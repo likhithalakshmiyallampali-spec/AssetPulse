@@ -8,8 +8,8 @@ AssetPulse is a production-grade, full-stack inventory management and asset trac
 
 ##  Mandatory Artifact Links
 
-* **Source Code Repository:** [GitHub Repository](https://github.com/likhithalakshmiyallampali-spec/AssetPulse)[cite: 1]
-* **Docker Hub Public Image:** [likhi97/assetpulse-api:v1](https://hub.docker.com/r/likhi97/assetpulse-api)[cite: 1]
+* **Source Code Repository:** [GitHub Repository](https://github.com/likhithalakshmiyallampali-spec/AssetPulse)
+* **Docker Hub Public Image:** [likhi97/assetpulse-api:v1](https://hub.docker.com/r/likhi97/assetpulse-api)
 
 ---
 
@@ -70,7 +70,7 @@ Backend API will be accessible at: http://localhost:8000
 ##2. Frontend Setup (React + Vite)
 Open a new terminal window:
 cd frontend
-# Install Node modules and launch development server[cite: 1]
+# Install Node modules and launch development server
 npm install
 npm run dev
 Frontend Dashboard will be accessible at: http://localhost:5173
